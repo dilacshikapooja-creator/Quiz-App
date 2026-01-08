@@ -1,0 +1,113 @@
+* { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(180deg, #4b148f, #7a2ff4);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .app {
+      width: 360px;
+      padding: 20px;
+      animation: fadeIn 0.6s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .timer {
+      background: #7d5cff;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+.progress-text {
+      text-align: center;
+      color: #fff;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 8px;
+      background: rgba(0,0,0,0.3);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+
+    .progress {
+      height: 100%;
+      background: #4cd964;
+      width: 0%;
+      transition: width 0.4s ease;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+        .category {
+      color: #aaa;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .question {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .option {
+      padding: 14px;
+      border-radius: 12px;
+      border: 2px solid #eee;
+      margin-bottom: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .option:hover { background: #f5f5f5; }
+
+    .option.correct {
+      background: #e6ffe6;
+      border-color: #4cd964;
+    }
+
+    .option.wrong {
+      background: #ffe6e6;
+      border-color: #ff5c5c;
+    }
+
+    .option.disabled {
+      pointer-events: none;
+    }
+    .next-btn {
+      margin-top: 20px;
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 30px;
+      background: #7dff8a;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      display: none;
+    }
